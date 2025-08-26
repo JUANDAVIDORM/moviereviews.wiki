@@ -17,7 +17,7 @@ La captura debe contener el **navbar (con una imagen estática)**.
 ---
 
 ## 📱 Página minimizada (responsive)
-<img src="https://github.com/user-attachments/assets/f9bce66e-0c6e-481f-8c64-bbbc9cb5e23a" width="700">
+<img src="<img width="1096" height="1117" alt="image" src="https://github.com/user-attachments/assets/b4bb0b90-61d5-4240-b541-fc32a7a89407" />" width="700">
 
 ---
 
