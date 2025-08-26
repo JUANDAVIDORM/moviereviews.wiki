@@ -35,6 +35,9 @@ La captura debe contener el **navbar (con una imagen estática)**.
 <img src="https://github.com/user-attachments/assets/53a22b07-81ea-4dc6-8eb8-0a463332b59d" width="800">
 
 
-Card
-<img src="img width="919" height="1003" alt="image" src="https://github.com/user-attachments/assets/ef173afa-7d25-4ca2-9b3d-236d53bf484d" width="800">
+##Card
+
+<img src="
+<img width="919" height="1003" alt="Screenshot 2025-08-25 201333" src="https://github.com/user-attachments/assets/8c3b8092-c849-411f-bf10-92498b528742" />
+" width="800">
 
